@@ -1,0 +1,21 @@
+# Node
+node_modules/
+.next/
+
+# Env files
+.env
+.env.*
+.env.local
+
+# Git
+.git/
+.gitignore
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log

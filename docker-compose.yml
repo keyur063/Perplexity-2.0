@@ -1,0 +1,21 @@
+version: "3.9"
+
+services:
+  backend:
+    build: ./server
+    container_name: perplexity-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./server/.env
+
+  frontend:
+    build: ./client
+    container_name: perplexity-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_API_BASE: http://backend:8000
+    depends_on:
+      - backend
+

@@ -1,0 +1,10 @@
+fastapi==0.110.0
+uvicorn==0.29.0
+python-dotenv==1.0.1
+langchain==0.3.19
+langchain-community==0.3.18
+langgraph==0.2.44
+langchain-groq==0.2.0
+tavily-python==0.3.3
+ipykernel==6.29.5
+
